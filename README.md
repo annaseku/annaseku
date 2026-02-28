@@ -1,5 +1,5 @@
 ## Hi, I'm Anna 👋
-I'm a UniMelb student currently learning backend and systems development. Connect with me on LinkedIn: www.linkedin.com/in/anna-sekulic
+I'm a UniMelb student majoring in Computing and Software Systems. Connect with me on LinkedIn: www.linkedin.com/in/anna-sekulic
 <!--
 **annaseku/annaseku** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
